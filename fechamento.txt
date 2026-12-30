@@ -1,0 +1,10 @@
+MF OBRAS 2.3 | FECHAMENTO MF
+
+Se você já configurou a versão 2.2, preserve o titular e a equipe. Antes de atualizar, faça backup, confira as regras atuais e aplique a alteração de cronograma/firestore.rules ao banco de cronograma. O banco financeiro mantém as regras 2.2. Publique o novo site e confira os acessos com duas contas. Se esta é a primeira instalação, siga LEIA_PRIMEIRO.txt e README.md.
+
+1. Entre com uma conta autorizada para Obras e Financeiro. Abra Fechamento MF ou use o atalho dentro de Obras. Caso não exista a obra, aprove primeiro a proposta correspondente.
+2. Escolha a obra e importe o Excel original em formato XLSX. Cada aba do modelo aparece separadamente. Use Revisar aba, confira os dados e salve. Volte ao seletor de obras antes de revisar a outra aba se ela se referir a outro contrato. O nome do arquivo não comprova que as duas abas sejam do mesmo contrato.
+3. Para começar do zero, clique em Novo fechamento. Cada linha registra um total vendido, o fornecedor e seu custo. Para custo por unidade, informe a quantidade numérica e marque Multiplicar custo pela quantidade. O serviço extra é um custo adicional. Não repita nele um valor já incluído em fornecedor.
+4. Desconto e repasse são calculados sobre a soma bruta vendida. O saldo MF é o bruto menos desconto, fornecedores, serviços extras e repasse. O saldo pode incluir custos ainda não detalhados. As observações ajudam a registrar essas pendências.
+5. Salve antes de trocar de tela. Use Editar, Excluir ou PDF interno na lista de fechamentos. O PDF contém custos e saldos. Cada versão é independente. Este módulo não altera o valor do contrato, não gera pagamentos e não entra automaticamente no lucro do painel. O backup geral inclui os fechamentos.
+6. O importador atende ao modelo enviado, com cabeçalho na linha 3, produtos nas colunas A a H, linha VALOR TOTAL e fórmulas percentuais do modelo. Não é um interpretador genérico de Excel. Ele verifica o saldo contra o total armazenado no XLSX. Recalcule e salve o Excel antes de importar. A planilha é lida no aparelho, e somente o fechamento confirmado é gravado. Evite publicar planilhas de clientes no repositório.

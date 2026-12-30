@@ -1,0 +1,12 @@
+{
+  "firestore": [
+    {
+      "database": "ai-studio-443e7bff-7dfc-4d75-b3b5-04be7e7ef5c0",
+      "rules": "cronograma/firestore.rules"
+    },
+    {
+      "database": "ai-studio-9bc42ac5-11f3-4fd4-b9a8-9ef5b9e06614",
+      "rules": "financeiro/firestore.rules"
+    }
+  ]
+}

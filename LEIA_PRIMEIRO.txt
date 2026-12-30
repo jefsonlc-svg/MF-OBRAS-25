@@ -1,0 +1,23 @@
+MF OBRAS 2.5 | ACESSO POR CONTA GOOGLE
+Se a versão web 2.3 já estiver configurada, mantenha o Firebase e as regras existentes. Faça backup, atualize o código e gere uma nova compilação. Consulte CALCULADORAS.txt para as permissões e o roteiro de teste.
+Para atualizar da versão 2.2 e importar planilhas, consulte fechamento.txt.
+
+Este pacote é a versão web para uma empresa. A versão local de demonstração não usa estas permissões. A equipe abre o link publicado. Não compartilhe o editor, o repositório ou o painel do Firebase com funcionários.
+
+ANTES DE PUBLICAR
+1. Faça backup dos dados e das regras dos dois bancos. Confirme no README.md o projeto Firebase e os identificadores dos bancos. Esta versão restringe os bancos ao espaço de um titular. Se houver outras empresas ou usuários independentes usando esses bancos, não substitua as regras sem planejar a separação. A troca bloqueia o acesso antigo por código e não apaga os registros.
+2. Importe o projeto conforme o README.md. Em Authentication, ative Google e autorize o domínio do site. Entre uma vez com a conta Google que será titular para localizar seu UID em Authentication > Users. Se já usa o MF Obras, escolha a conta que possui os dados. Confira pessoalmente o e-mail. Não use o UID de um funcionário.
+3. No console Firestore, selecione o banco nomeado do cronograma. Crie a coleção settings e o documento company. Adicione somente um campo, de tipo string, chamado ownerUid. Cole o UID do titular, sem espaços. Repita no banco nomeado do financeiro com o mesmo UID. Não use o banco (default). Se já existir esse caminho, confira seu conteúdo antes de prosseguir. O aplicativo lê esse documento e não pode alterá-lo.
+4. Revise e publique as regras de ambos os bancos conforme README.md. O login sozinho não protege os registros. Use o arquivo cronograma/firestore.rules no cronograma e financeiro/firestore.rules no financeiro. Confira os dois antes de liberar o link. Não publique regras abertas.
+5. Entre como titular. Em Administração, use Atualizar consulta sem preços para preparar as obras e materiais antigos. Aguarde a confirmação. Novos registros do painel já atualizam essa consulta.
+6. Em Administração > Adicionar usuário, informe nome e e-mail exato da conta Google. Selecione perfil, obras e módulos. Revise as opções de valores e de todas as obras antes de salvar. Cada novo colaborador precisa ser cadastrado por e-mail, inclusive quem tinha acesso por código. Envie o link do site por conta própria. Não há envio de convite automático.
+
+TESTE DE ACEITAÇÃO
+Use registros fictícios. Em uma janela privada, entre com outra conta. Sem cadastro, a conta deve ficar na tela de acesso. Cadastre-a como Funcionário, escolha uma obra e teste novamente. Verifique se a outra obra e os valores permanecem ocultos. Bloqueie a conta com o site aberto e confirme a saída. Repita o teste com o perfil Financeiro, verificando os dois bancos. Confira Histórico e Último acesso.
+
+COMO FUNCIONA
+• O titular controla a equipe, o histórico e o backup geral. O último acesso registra a entrada no painel, não a presença online.
+• Funcionário e Engenheiro começam sem preços. Selecione de 1 a 10 obras ou todas, inclusive futuras. O cronograma limitado mostra os cronogramas vinculados às obras selecionadas. Diário e Materiais dependem de Obras.
+• Sem valores, Obras e Materiais são de consulta. O Diário permite registros, fotos e alterações nas obras autorizadas. Nome do cliente e endereço ficam visíveis. Observações, fotos, cronogramas e anexos não passam por censura automática. Não inclua dados sigilosos nesses conteúdos.
+• Com valores, Obras e Materiais permitem alterações. Clientes, Financeiro e Propostas são módulos globais e exigem todas as obras. Financeiro e Propostas exigem exibir valores. A calculadora é independente e pode exibir preços locais. Use perfis de navegador separados em aparelhos compartilhados.
+• Bloquear mantém o cadastro. Excluir remove a autorização. A retirada de permissão depende da conexão e não recolhe cópias já baixadas. Se uma alteração de acesso falhar, repita e verifique os dois bancos. O histórico cobre operações registradas pelo aplicativo e não equivale a auditoria externa.

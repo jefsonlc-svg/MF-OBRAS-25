@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "./propostas/src/index.css";
+@import "./cronograma/src/index.css";
+@import "./financeiro/src/index.css";
+:root{--bar:56px}
+#suite{display:flex;align-items:center;justify-content:center;height:var(--bar);gap:8px;background:#151d28;color:#d6dde5;font:600 13px system-ui}
+#suite strong,#suite a,.cards a div{display:flex;align-items:center;gap:9px}
+#suite strong{margin-right:5vw;color:white;font-size:17px}
+#suite a{padding:10px 16px;border-radius:8px}
+#suite a:hover{background:#293646}
+#suite a[aria-current]{background:#fff;color:#192333}
+#suite a[aria-current] svg{color:#c94710}
+@media screen{
+.area{height:calc(100dvh - var(--bar));overflow:auto}
+.area .min-h-screen{min-height:calc(100dvh - var(--bar))}
+.area .h-screen{height:calc(100dvh - var(--bar))}
+}
+.home{margin:auto;max-width:1120px;padding:clamp(30px,8vh,100px) 22px;color:#192333;font-family:"Plus Jakarta Sans",system-ui}
+.home small{letter-spacing:3px;font-weight:800;color:#bb440f}
+.home h1{font-size:clamp(31px,5vw,54px);letter-spacing:-.05em;font-weight:750}
+.home p,.home aside{font-size:15px;color:#4c5c70;line-height:1.65}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:32px 0}
+.cards a{display:flex;flex-direction:column;background:white;padding:28px;border-radius:18px;border:1px solid #dce2ea;box-shadow:0 5px 12px #15203506}
+.cards a:hover{border-color:#e85a24;box-shadow:0 6px 22px #15203512}
+.cards a div{justify-content:space-between;color:#d44d15}
+.cards h2{font-size:23px;letter-spacing:-.03em;font-weight:700;margin:24px 0 8px}
+.cards p{flex:1;font-size:14px}
+.cards b{font-size:12px;color:#536175;border-top:1px solid #e5eaf0;padding-top:14px;margin-top:22px}
+.home aside{border-left:3px solid #e85a24;padding-left:16px;font-size:14px}
+@media(max-width:760px){
+#suite strong{display:none}
+#suite{gap:0}
+#suite a{flex:1;flex-direction:column;font-size:11px;gap:4px;padding:6px 0}
+.cards{grid-template-columns:1fr;gap:12px;margin:18px 0}
+.cards a{padding:17px;display:block}
+.cards a div{float:right}
+.cards a div svg:last-child{display:none}
+.cards h2{margin:0 0 6px;font-size:19px}
+.cards b{display:block;margin-top:8px;padding:0;border:none}
+.home{padding:22px 16px}
+}
+body{background:#f6f5f2;color:#21201f;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+#suite{background:#1b1b1c}
+#suite a:hover{background:#393532}
+#suite a[aria-current]{background:#393532;color:#fff}
+#suite a[aria-current] svg{color:#ff8851}
+.entry,.empty{display:grid;place-items:center;align-content:center;min-height:calc(100dvh - var(--bar));padding:22px;gap:18px;text-align:center}
+.entry{min-height:100dvh;background:linear-gradient(115deg,#171718 40%,#282624);position:relative;overflow:hidden;text-align:left}
+.entry:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:42px 42px}
+.entry:after{content:"";position:absolute;left:62%;width:58vw;height:150vmax;border-left:5vw solid #e85a24;box-shadow:-2vw 0 #171718,-4vw 0 #e85a24;transform:skewX(-30deg);opacity:.9}
+.entry section{position:relative;z-index:1;width:min(440px,90vw);padding:clamp(24px,5vw,44px);border-radius:22px;background:white;box-shadow:0 20px 60px #0004}
+.entry small,.home section small{display:block;font-weight:800;color:#b84316;font-size:11px;letter-spacing:2.5px;margin-top:26px}
+.entry h1,.home h1,.empty h2{font-size:clamp(32px,6vw,44px);letter-spacing:-.045em;font-weight:800;color:#21201f}
+.entry p,.entry footer,.empty p{font-size:15px;line-height:1.6;color:#595858}
+.entry button,.cta{display:flex;align-items:center;justify-content:center;gap:14px;background:#1b1b1c;color:white;font-size:15px;font-weight:700;padding:15px 20px;border-radius:10px;cursor:pointer}
+.entry button{width:100%;margin:32px 0 14px}
+.entry button:hover,.cta:hover{background:#a93209}
+.entry button span{font:900 19px Arial;color:#ff915e}
+.entry footer{font-size:12px;text-align:center}
+.entry [role=alert]{font-size:13px;color:#932b07;margin-bottom:10px}
+.home{padding-top:18px;color:#222}
+.identity,.transfer,.identity button,.transfer button,.transfer label,.updates a{display:flex;align-items:center;gap:8px;min-width:0}
+.identity,.transfer{justify-content:flex-end;color:#514f4d;font-size:13px}
+.identity span,.updates span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.identity button,.transfer button,.transfer label,.notice button{background:white;cursor:pointer;border:1px solid #ddd9d5;border-radius:9px;padding:9px 13px;font-weight:600;white-space:nowrap}
+.cards{margin:24px 0}
+.cards a,.updates{border:1px solid #e4e1de;border-radius:16px;padding:23px;background:white}
+.cards a div{justify-content:flex-start;float:none;font-size:17px;color:#262424;font-weight:750}
+.cards svg:first-child{color:#ca410d}
+.cards svg:last-child{margin-left:auto;color:#767473}
+.cards p{color:#5e5a56;margin-top:20px;font-size:13px;flex:none}
+.cards h2{margin:3px 0;font-size:clamp(22px,2.25vw,30px);overflow-wrap:anywhere}
+.cards b{color:#68625c}
+.updates h3{font-weight:750;font-size:17px;padding-bottom:8px}
+.updates p{font-size:14px}
+.updates a{padding:14px 0;border-top:1px solid #eeeae8;font-size:14px;font-weight:650}
+.updates a:hover{color:#b3390b}
+.updates a small{display:block;text-overflow:ellipsis;overflow:hidden;font-size:11px;color:#686461;margin-top:3px;font-weight:500}
+.updates b{margin-left:auto;white-space:nowrap}
+.transfer{flex-wrap:wrap;justify-content:flex-start;margin-top:16px}
+.transfer input{position:absolute;opacity:0;width:1px;height:1px}
+.transfer label:focus-within{outline:2px solid #ba4517}
+.notice{background:#fff2dc;font-weight:600;color:#86300d;text-align:center;font-size:13px;padding:8px;position:sticky;top:0;z-index:42}
+.notice button{margin:2px 6px;padding:6px 10px}
+@media(max-width:760px){
+ .home section small{margin-top:14px}
+ .cards{margin:16px 0;gap:9px}
+ .cards a,.updates{padding:15px}
+ .cards a div{font-size:15px}
+ .cards p{margin-top:8px}
+ .cards h2{font-size:21px}
+ .cards b{font-size:11px;margin:0}
+ .identity,.transfer{font-size:12px}
+ .transfer label,.transfer button{padding:9px}
+}

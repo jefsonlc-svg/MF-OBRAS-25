@@ -1,0 +1,23 @@
+Leia LEIA_PRIMEIRO.txt para configurar os acessos.
+
+MF OBRAS 2.5 • ROTEIRO DE USO
+
+1. Abra Clientes, cadastre uma pessoa e escolha Criar proposta. Preencha a descrição dos itens, a quantidade e o preço. No celular, Mais abre o menu completo.
+
+2. Veja CALCULADORAS.txt para criar uma proposta pelo primeiro cálculo, editar sem duplicar e gerar o PDF completo.
+
+3. Em Orçamentos, aprove ou arquive a proposta. A aprovação cria uma obra e um cronograma com até 80 etapas. Escolha o início e a entrega. Revise as durações provisórias de um dia útil por item. Duplique a proposta aprovada para emitir uma revisão. A obra guarda o valor acordado na aprovação. Ajustes posteriores no prazo de entrega da obra e no planejamento detalhado são independentes.
+
+4. Em Obras, selecione a obra. Em Novo lançamento, registre parcelas a receber, despesas extras ou mão de obra avulsa. Marque a opção de recebimento ou pagamento efetivado para atualizar o fluxo de caixa. Use a data prevista enquanto estiver pendente e informe a data real na baixa.
+
+5. Para empreitadas, cadastre primeiro o contratado no Financeiro. Em Obras, use Vincular contrato para selecionar uma planilha existente ou criar uma empreitada informando o contratado e o custo. Cada contrato fica vinculado a uma única obra. Pague pelo módulo Financeiro. Não duplique o mesmo custo em um lançamento avulso. Um contrato antigo sem vínculo aparece no caixa geral, mas só entra no lucro da obra depois da vinculação.
+
+6. Em Materiais, registre ambiente, item, quantidade e preço. O custo previsto entra no resultado mesmo antes do pagamento. Lucro estimado = valor aprovado menos materiais, mão de obra contratada e avulsa e despesas extras. Margem = lucro dividido pelo valor aprovado. A receber = valor aprovado menos recebimentos efetivos, com mínimo zero. O gráfico considera os últimos seis meses de movimentações efetivas. Clique nas barras para conferir os valores.
+
+7. No Diário de obra, escolha a obra, cadastre serviços, equipe, ocorrências e até quatro fotos por registro. Se o tamanho exceder o limite, faça mais de um registro. O PDF fotográfico lista os registros em ordem de data. Em Obras, edite e marque Obra concluída quando finalizar.
+
+8. O sino reúne avisos internos de propostas perto do vencimento, entregas, etapas, compras e lançamentos pendentes com prazo vencido ou nos próximos sete dias. As etapas em aberto também aparecem abaixo. Esses avisos são consultados dentro do sistema, sem envio de mensagens ou notificações externas. O botão WhatsApp abre a conversa pelo telefone informado no cadastro.
+
+9. Em Administração, confira os perfis, o histórico e o backup. A simulação permite ver os menus de cada perfil. Qualquer alteração durante a simulação afeta os dados do espaço aberto. A área de Administração permanece disponível para sair da simulação. Somente o titular administra acessos e recuperação, inclusive quando concede todos os módulos a outro administrador.
+
+10. Baixe o backup 2.1 em local privado. A recuperação inclui registros ausentes do mesmo espaço e mantém as versões existentes. Os registros restaurados recebem novas datas técnicas de gravação. Equipe e histórico são exportados para consulta, sem reativar acessos ou reescrever eventos. O arquivo inclui as fotos dos diários e os anexos do financeiro encontrados no dispositivo. Preserve cópias dos originais. O histórico registra as principais operações feitas pelo aplicativo e não substitui uma auditoria externa.

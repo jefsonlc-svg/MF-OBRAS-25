@@ -1,0 +1,11 @@
+MF OBRAS 2.5 | CALCULADORAS E ORÇAMENTOS
+
+1. Em Calculadoras, escolha Novo orçamento e selecione o cliente cadastrado. Para continuar uma proposta, escolha o orçamento pendente no seletor. Você pode cadastrar um cliente em Clientes antes de começar. Sem seleção, o orçamento nasce sem cliente e pode ser vinculado na tela Orçamentos.
+2. Calcule e clique em Adicionar ao orçamento. O primeiro item cria a proposta pendente. Os seguintes entram no mesmo orçamento até você escolher outro. Adicionar cria um item novo. Para corrigir um existente, use Editar cálculo e Atualizar cálculo. Salvar no histórico mantém uma cópia local.
+3. Em Orçamentos, clique em Cálculos para reabrir. Na aba Orçamento da calculadora escolha Editar cálculo. Para cimento e areia, abra a aba própria e clique em Editar ao lado do ambiente. Use Novo ambiente para criar outro par de itens.
+4. Clique em Abrir orçamento para conferir o conjunto de itens e gerar o PDF da proposta. No celular, use a aba PDF. A prévia interna de uma calculadora pode mostrar só parte dos itens. Os cálculos automáticos usam o preço de venda e as medidas dos ambientes.
+5. Aguarde o fim do aviso de salvamento antes de sair. Remover um cálculo na calculadora também remove o item vinculado da proposta. Para não perder uma alteração manual ao recalcular, corrija medidas e preços na calculadora. Itens da 2.3 e anteriores continuam editáveis no editor de proposta, mas não têm os dados de cálculo originais para reabertura. Para alterar uma proposta aprovada, crie uma revisão.
+6. Para a equipe online, habilite Calculadoras e Propostas. A seleção de clientes cadastrados requer também Clientes. Os dados dos cálculos, inclusive custos e fornecedores informados, ficam armazenados na proposta. Restrinja o acesso às propostas e aos backups a quem pode consultar esses valores. O fechamento e os pagamentos continuam separados do orçamento.
+
+Madeira na versão 2.5
+A descrição da proposta exibe o produto, o comprimento, a largura e a espessura nas unidades da calculadora, seguidos do ambiente quando preenchido. Para atualizar um item pendente criado na 2.4, abra Orçamentos > Cálculos > Editar cálculo. Confira as medidas e o ambiente antes de clicar em Atualizar cálculo. Gere novamente o PDF da proposta. A atualização preserva as propostas aprovadas.
